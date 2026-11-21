@@ -20,7 +20,7 @@ const shiftSections = [
   }
 ];
 
-const team = ["Julien", "Mehssen", "Mostafa", "Eliane", "Rassil", "Racha", "Laura", "Ali Ahmad", "Assaad", "Zelda", "Azzam", "Mahmoud", "Joseph"];
+const team = ["Julien", "Mehssen", "Mostafa", "Eliane", "Rassil", "Racha", "Laura", "Ali Ahmad", "Assaad", "Zelda", "Azzam", "Mahmoud", "Joseph", "Jad"];
 // Keep colors tied to names so roster changes never shift anyone's color.
 const staffPaletteIndexByName = {
   Julien: 0,
@@ -36,6 +36,7 @@ const staffPaletteIndexByName = {
   Azzam: 11,
   Mahmoud: 12,
   Joseph: 12,
+  Jad: 3,
 };
 const staffPalette = [
   { text: "#16433d", background: "#dff5ee", border: "#35a285" },

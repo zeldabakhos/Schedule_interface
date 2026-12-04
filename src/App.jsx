@@ -20,7 +20,7 @@ const shiftSections = [
   }
 ];
 
-const team = ["Julien", "Mehssen", "Mostafa", "Eliane", "Rassil", "Racha", "Laura", "Ali Ahmad", "Assaad", "Zelda", "Azzam", "Mahmoud", "Joseph", "Jad"];
+const team = ["Julien", "Mehssen", "Mostafa", "Eliane", "Rassil", "Racha", "Laura", "Ali Ahmad", "Assaad", "Zelda", "Azzam", "Mahmoud", "Joseph", "Jad", "Walid"];
 // Keep colors tied to names so roster changes never shift anyone's color.
 const staffPaletteIndexByName = {
   Julien: 0,
@@ -37,6 +37,7 @@ const staffPaletteIndexByName = {
   Mahmoud: 12,
   Joseph: 12,
   Jad: 3,
+  Walid: 13,
 };
 const staffPalette = [
   { text: "#16433d", background: "#dff5ee", border: "#35a285" },
@@ -51,7 +52,8 @@ const staffPalette = [
   { text: "#2f4a25", background: "#dfefd9", border: "#6a9f5b" },
   { text: "#7b3155", background: "#ffe4f0", border: "#ef9bc2" },
   { text: "#194061", background: "#e0f2fe", border: "#3b82b6" },
-  { text: "#55321f", background: "#f4e1d6", border: "#c47a4e" }
+  { text: "#55321f", background: "#f4e1d6", border: "#c47a4e" },
+  { text: "#374151", background: "#e5e7eb", border: "#6b7280" }
 ];
 
 const initialAssignments = [];

@@ -373,6 +373,12 @@ input[type="time"] {
   border-color: #c47a4e;
 }
 
+.event-pill.staff-color-13 {
+  color: #374151;
+  background: #e5e7eb;
+  border-color: #6b7280;
+}
+
 .cell-add {
   display: inline-flex;
   align-items: center;
